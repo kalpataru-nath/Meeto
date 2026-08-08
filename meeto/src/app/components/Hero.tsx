@@ -94,7 +94,7 @@ export default function Hero() {
                 className="mt-4 inline-flex items-center gap-3 rounded-md bg-violet-600 px-5 py-3 text-white shadow-lg transition hover:scale-105 hover:cursor-pointer hover:bg-violet-500 active:scale-95"
               >
                 <Video className="h-5 w-5" />
-                Start a room
+                Start chat
               </button>
 
               <div className="mt-10 flex items-center gap-6 text-sm text-zinc-400">
@@ -109,7 +109,7 @@ export default function Hero() {
               <div className="aspect-4/3 w-full overflow-hidden rounded-2xl border border-white/5 bg-linear-to-br from-violet-800/40 via-indigo-800/30 to-black shadow-2xl">
                 <div className="flex flex-col gap-4 p-6">
                   <div className="w-40 rounded-lg bg-linear-to-r from-violet-600 to-pink-500 p-2 text-xs font-medium">
-                    Live room • 3 participants
+                    Live room 2 participants
                   </div>
                   <div className="flex-1 grid grid-cols-2 gap-3">
                     <div className="rounded-md bg-zinc-900/60" />
